@@ -1,3 +1,5 @@
+<img width="1919" height="989" alt="image" src="https://github.com/user-attachments/assets/575c720b-afc5-403c-b522-4129892b1ee5" />
+
 Hey guys! 👋
 
 I've created a Chrome extension called *Bookmark Space* that transforms your new tab into a beautiful, personalized bookmark dashboard.
@@ -21,3 +23,4 @@ I've created a Chrome extension called *Bookmark Space* that transforms your new
 Open a new tab and enjoy!
 
 Please try it out, share your feedback, and give the GitHub repository a star if you like it. ❤️
+<img width="1919" height="989" alt="image" src="https://github.com/user-attachments/assets/5e31b44d-f030-4c6d-8fb7-a85afb9ddbe1" />
