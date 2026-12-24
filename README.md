@@ -18,7 +18,7 @@ I've created a Chrome extension called *Bookmark Space* that transforms your new
 2. Open chrome://extensions/
 3. Enable Developer mode.
 4. Click Load unpacked.
-5. Select the folder containing manifest.json.
+5. Select the entire extracted Bookmark Space folder and click Select Folder.
 
 Open a new tab and enjoy!
 
